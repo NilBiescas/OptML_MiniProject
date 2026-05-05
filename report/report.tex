@@ -1,0 +1,71 @@
+\documentclass[10pt,conference,compsocconf]{IEEEtran}
+
+\usepackage{hyperref}
+\usepackage{graphicx}	% For figure environment
+
+
+\begin{document}
+\title{Mini-Project Report}
+
+\author{
+  Author Name\\
+  \textit{EPFL, Switzerland}
+}
+
+\maketitle
+
+\begin{abstract}
+  This is the abstract for the mini-project report.
+\end{abstract}
+
+\section{Introduction}
+This report explores various potential project themes for the Optimization for Machine Learning mini-project. The project focuses on the practical implementation and empirical analysis of optimization algorithms in real-life machine learning applications.
+
+\section{Project Themes and Scopes}
+Based on the provided guidelines, several research directions can be categorized into major themes:
+
+\subsection{Understanding Local Minima and Landscape}
+This theme focuses on the geometry of the optimization landscape in deep learning. Research topics include:
+\begin{itemize}
+    \item \textbf{Shape of Local Minima:} Comparing how different optimizers (SGD, Adam, Muon, GD) find local minima of different 'shapes' depending on hyperparameters like step-size and batch size.
+    \item \textbf{Data Influence:} Investigating how the order of training data affects the convergence and final result in LLMs or CNNs.
+    \item \textbf{Trajectory Analysis:} Examining whether the behavior of training steps resembles the convex case and if theoretical properties (e.g., Lipschitzness, noise bounds) are predictive of actual performance.
+    \item \textbf{Implicit Regularization:} Studying how small batch sizes flatten the landscape and encourage solutions with better generalization properties.
+\end{itemize}
+
+\subsection{Advanced Optimization Algorithms}
+This theme investigates alternatives to standard first-order methods:
+\begin{itemize}
+    \item \textbf{Second-Order Methods:} Evaluating (Quasi-)Newton methods, the secant method, and practical second-order ideas like Shampoo or AdaHessian for neural network training.
+    \item \textbf{Coordinate-wise Schemes:} Comparing data-dependent coordinate-wise learning rate schemes such as signSGD, Lion, and Muon.
+    \item \textbf{Alternative Frameworks:} Exploring variants of Frank-Wolfe and Coordinate-Descent for deep learning (e.g., Scion, MVR).
+    \item \textbf{Zero-Order Optimization:} Testing the viability of gradient-free methods for fine-tuning large-scale models.
+\end{itemize}
+
+\subsection{Large-Scale and Distributed Optimization}
+This theme addresses the challenges of training in distributed or high-throughput environments:
+\begin{itemize}
+    \item \textbf{Scalability:} Determining the scalability limits of very large mini-batches and the impact of schedules like WSD (Wait-and-See-Draw).
+    \item \textbf{Asynchronous and Distributed SGD:} Analyzing the effects of delays in asynchronous settings and data heterogeneity in decentralized or federated learning.
+\end{itemize}
+
+\subsection{Specialized Optimization Topics}
+Additional specialized areas include:
+\begin{itemize}
+    \item \textbf{Quantized SGD:} Investigating how coarse quantization of gradients and iterates affects optimization performance and generalization.
+    \item \textbf{Meta-Learning:} Exploring techniques to learn optimization parameters, such as learning rates or data point importance, dynamically.
+    \item \textbf{Sequential Learning:} Studying optimization in life-long learning scenarios where tasks and distributions evolve over time.
+\end{itemize}
+
+\section{Deliverables and Criteria}
+\label{sec:deliverables}
+The project requires a 3-page scientific report and a reproducible code repository. Grading is based on the quality of empirical comparison against baselines, scientific novelty, and the clarity of the write-up.
+
+\section*{Acknowledgements}
+Acknowledgements.
+
+\newpage
+\bibliographystyle{IEEEtran}
+\bibliography{literature}
+
+\end{document}
